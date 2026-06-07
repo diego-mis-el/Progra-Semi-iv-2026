@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Specifies the rules that determine which files to include in a
+   temporary application backup during a device-to-device transfer.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- TODO: Use <include> and <exclude> elements to control which files
+             are backed up. -->
+    </cloud-backup>
+    <!--
+    <device-transfer>
+        <include .../>
+    </device-transfer>
+    -->
+</data-extraction-rules>
